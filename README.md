@@ -43,3 +43,23 @@ This repository contains functional code for the following backend operations:
 ## Future Development Roadmap
 * Implement complete Object-Oriented encapsulation (Getters/Setters) in the Entity class.
 * Expand architectural scope to full CRUD capabilities (Update via `session.merge()` and Delete via `session.remove()`).
+
+repository-root/
+│
+├── .env                         # Critical security firewall (PostgreSQL credentials)
+├── .gitignore                   # Security exclusion rules
+├── pom.xml                      # Maven dependencies and build parameters
+├── README.md                    # System documentation and setup guide
+│
+└── src/
+├── main/
+│   ├── java/
+│   │   └── com/
+│   │       └── telusko/
+│   │           ├── Alien.java   # JPA Entity Class (Database Mapping)
+│   │           └── Main.java    # Application Entry Point & Transaction Logic
+│   │
+│   └── resources/
+│       └── hibernate.cfg.xml    # Hibernate and connection pool configuration
+│
+└── test/                        # Architecture for unit and integration testing
