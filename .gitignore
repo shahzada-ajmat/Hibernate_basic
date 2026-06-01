@@ -1,0 +1,50 @@
+# ==========================================
+# 1. SECURITY & CREDENTIALS (CRITICAL)
+# ==========================================
+.env
+*.env
+.env.*
+credentials.json
+secrets.yml
+
+# ==========================================
+# 2. MAVEN & COMPILED OUTPUT (BUILD DATA)
+# ==========================================
+target/
+out/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+# Note: We do NOT ignore the maven-wrapper.properties so others can build the project without installing Maven
+.mvn/wrapper/maven-wrapper.jar
+
+# ==========================================
+# 3. INTELLIJ IDEA (WORKSPACE SETTINGS)
+# ==========================================
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# ==========================================
+# 4. LOGS & CACHE
+# ==========================================
+*.log
+logs/
+.cache/
+
+# ==========================================
+# 5. OPERATING SYSTEM ARTIFACTS
+# ==========================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.dbgit init
